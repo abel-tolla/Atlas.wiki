@@ -10,6 +10,7 @@
 - [02: Storyboarding](Deliverable-02-Storyboarding)
 - [03: First Sprint](Deliverable-03-First-Sprint)
 - [04: Business Logic](Deliverable-04-Business-Logic)
+- [05: Endgame](Endgame)
 
 **Code**
 - [Implementation Summary](Implementation-Summary)

@@ -23,4 +23,5 @@ Atlas is a web app that puts every calendar you use (Google, Outlook, Canvas, Ap
 | 02: Storyboarding | [Deliverable 02](Deliverable-02-Storyboarding) | Feature epics and the consolidated Calendar View storyboard |
 | 03: First Sprint | [Deliverable 03](Deliverable-03-First-Sprint) | Sprint 1 MVP (Today screen), design decisions, challenges |
 | 04: Business Logic | [Deliverable 04](Deliverable-04-Business-Logic) | Change log, technology, contributions and design diagrams, software reuse |
+| 05: Endgame | [Endgame](Endgame) | The AI assistant with proposals and approval: change log, technology, 20 design diagrams, reuse, takeaways and what is next |
 | All sprints | [Implementation Summary](Implementation-Summary) | One sentence for each source file in the MVP |

@@ -9,12 +9,16 @@ Each feature is a GitHub issue. Its user stories are sub-issues, and each user s
 | Epic | Issue | Priority | Status |
 | --- | --- | --- | --- |
 | Login | [#7](https://github.com/abel-tolla/Atlas/issues/7) | Must | Built in Sprint 2 |
-| Sync Events | [#9](https://github.com/abel-tolla/Atlas/issues/9) | Must | Engine built in Sprint 2. Provider adapters next. |
-| Connect Microsoft Calendar | [#10](https://github.com/abel-tolla/Atlas/issues/10) | Must | Planned |
-| Calendar View | [#11](https://github.com/abel-tolla/Atlas/issues/11) | Must | UI built in Sprint 2, on mock data |
-| Today Dashboard and Inbox | [#17](https://github.com/abel-tolla/Atlas/issues/17) | Must | UI built in Sprint 1, on mock data |
-| AI Chat | [#24](https://github.com/abel-tolla/Atlas/issues/24) | Must | Composer UI only |
-| Connect Canvas | [#44](https://github.com/abel-tolla/Atlas/issues/44) | Should | Planned |
+| Sync Events | [#9](https://github.com/abel-tolla/Atlas/issues/9) | Must | Built. One shared iCal adapter serves all three providers. |
+| Connect Google Calendar | [#8](https://github.com/abel-tolla/Atlas/issues/8) | Must | Built in Sprint 3, by secret iCal link |
+| Connect Microsoft Calendar | [#10](https://github.com/abel-tolla/Atlas/issues/10) | Must | Built in Sprint 3, by published ICS link |
+| Calendar View | [#11](https://github.com/abel-tolla/Atlas/issues/11) | Must | Built. Reads the database since Sprint 3. |
+| Today Dashboard and Inbox | [#17](https://github.com/abel-tolla/Atlas/issues/17) | Must | Built. The inbox shows real pending proposals. |
+| Tasks | [#18](https://github.com/abel-tolla/Atlas/issues/18) | Must | Built in Sprint 3 |
+| AI Chat | [#24](https://github.com/abel-tolla/Atlas/issues/24) | Must | Built in Sprint 3. See [Endgame](Endgame). |
+| AI Tools | [#25](https://github.com/abel-tolla/Atlas/issues/25) | Must | Built in Sprint 3: four read tools |
+| Proposals and Approval | [#26](https://github.com/abel-tolla/Atlas/issues/26) | Must | Built in Sprint 3. Approval is the only path to the calendar. |
+| Connect Canvas | [#44](https://github.com/abel-tolla/Atlas/issues/44) | Should | Built in Sprint 3, by course feed link |
 
 ## All features (MoSCoW)
 
